@@ -17,11 +17,15 @@
 </script>
 <style>
 /* DESIGN B: "Game Plan" | poster typography, full-width bands, the path shown up front */
+/* Width-matched stand-in fonts: stop the poster headline re-wrapping (layout shift) while the web fonts load */
+@font-face{font-family:'Oswald Fallback';font-weight:500 600;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:76%}
+@font-face{font-family:'Source Sans Fallback';font-weight:400;src:local('Arial'),local('ArialMT'),local('Liberation Sans'),local('LiberationSans-Regular');size-adjust:93.8%}
+@font-face{font-family:'Source Sans Fallback';font-weight:600 700;src:local('Arial Bold'),local('Arial-BoldMT'),local('Liberation Sans Bold'),local('LiberationSans-Bold');size-adjust:88.7%}
 :root{
   --ink:#0c1413; --deep:#0a4a46; --deep-2:#07332f; --teal:#0f6f69; --teal-d:#0a4f4a; --mint:#bfe6e0;
   --gold:#d4ae3a; --bone:#e6f1ef; --rule:#0f6f69; --white:#fff;
   --dim:#46524f; --on-dark:rgba(255,255,255,.82);
-  --d:'Oswald','Arial Narrow',sans-serif; --b:'Source Sans 3',system-ui,sans-serif;
+  --d:'Oswald','Oswald Fallback','Arial Narrow',sans-serif; --b:'Source Sans 3','Source Sans Fallback',system-ui,sans-serif;
   --ease-out:cubic-bezier(.22,1,.36,1); --pad:80px; --gut:clamp(20px,4vw,56px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
